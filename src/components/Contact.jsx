@@ -51,7 +51,7 @@ export default function Contact() {
                     </svg>
                   ),
                   label: 'Correo electrónico',
-                  value: 'construlejes6@gmail.com',
+                  value: 'construlejes@gmail.com',
                   href: 'mailto:construlejes6@gmail.com',
                 },
                 {

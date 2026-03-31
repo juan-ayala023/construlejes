@@ -4,6 +4,7 @@ const navLinks = [
   { label: 'Inicio', href: '#inicio' },
   { label: 'Nosotros', href: '#nosotros' },
   { label: 'Servicios', href: '#servicios' },
+  { label: 'Fábrica', href: '#fabrica' },
   { label: 'Proyectos', href: '#proyectos' },
   { label: 'En venta', href: '#venta' },
   { label: 'Contacto', href: '#contacto' },
